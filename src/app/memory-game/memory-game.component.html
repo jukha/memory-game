@@ -1,0 +1,14 @@
+<ul>
+  <li
+    class="card"
+    #card
+    (click)="makeCardActive(card, element)"
+    [attr.data-faceValue]="element"
+    *ngFor="let element of input"
+  >
+    <div class="front">front</div>
+    <div class="back">{{ element }}</div>
+  </li>
+</ul>
+
+<button (click)="reset()">Reset</button>

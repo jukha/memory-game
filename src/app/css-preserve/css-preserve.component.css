@@ -1,0 +1,42 @@
+.card {
+    width: 250px;
+    height: 250px;
+    /*   background: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    perspective: 1000px;
+  }
+  
+  .front {
+    background: pink;
+  }
+  
+  .back {
+    background: orangered;
+  }
+  
+  .front,
+  .back {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backface-visibility: hidden;
+    transition: all 3s ease;
+  }
+  
+  .back {
+    transform: rotateY(180deg);
+  }
+  
+  .card:hover .front {
+    transform: rotateY(-180deg);
+  }
+  
+  .card:hover .back {
+    transform: rotateY(0);
+  }
+  
