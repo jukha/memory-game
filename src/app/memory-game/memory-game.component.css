@@ -1,10 +1,18 @@
 ul {
   display: grid;
   gap: 10px;
-  grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: repeat(4, 250px);
+  grid-template-columns: repeat(
+    4,
+    minmax(120px, 1fr)
+  ); /* Auto-adjusting columns */
+  grid-auto-rows: minmax(150px, auto); /* Auto-adjusting rows */
   list-style-type: none;
   padding-left: 0;
+  justify-content: center; /* Keeps items centered */
+}
+
+img {
+  width: 150px;
 }
 
 .card {
@@ -14,7 +22,6 @@ ul {
   justify-content: center;
   align-items: center;
   position: relative;
-  /* perspective: 1000px; */
 }
 
 .front {
